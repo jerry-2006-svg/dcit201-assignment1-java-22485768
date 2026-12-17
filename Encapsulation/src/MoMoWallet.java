@@ -13,12 +13,20 @@ public class MoMoWallet {
         }
         if (pin == null || !pin.matches("\\d{4}")) {
             throw new IllegalArgumentException("PIN must be exactly 4 digits");
+        }
 
         this.ownerName = ownerName;
         this.phoneNumber = phoneNumber;
         this.pin = pin;
-        this.balance = 0
+        this.balance = 0;
 
+    }
+    public boolean deposit(double amount){
+        if (amount <= 0){
+            return false;
+        }
+        balance += amount;
+        return true;
     }
 
 }
