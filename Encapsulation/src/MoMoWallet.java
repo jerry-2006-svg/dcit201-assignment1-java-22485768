@@ -29,4 +29,13 @@ public class MoMoWallet {
         return true;
     }
 
+    public boolean withdraw(double amount, String pin){
+        if (!this.pin.equals(pin) || amount <= 0 || amount > balance || (withdrawnToday + amount) > DAILY_LIMIT) {
+            return false;
+        }
+        balance -= amount;
+        withdrawnToday += amount;
+        return true;
+    }
+
 }
