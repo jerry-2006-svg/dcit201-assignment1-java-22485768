@@ -4,7 +4,65 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="6c41d7e5-3dc1-4fc9-9129-ba667b067c20" name="Changes" comment="Completed code on question 1 and 2" />
+    <list default="true" id="6c41d7e5-3dc1-4fc9-9129-ba667b067c20" name="Changes" comment="File name error">
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/.idea/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/Abstraction.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/src/EmailNotification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/src/Notification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/src/NotificationService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/src/NotificationTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/src/PushNotification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/src/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/src/Schedulable.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Q4-Abstraction/src/SmsNotification.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/DCIT201_assignment_1_java/EmailNotification.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/DCIT201_assignment_1_java/Notification.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/DCIT201_assignment_1_java/NotificationService.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/DCIT201_assignment_1_java/PushNotification.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/DCIT201_assignment_1_java/Schedulable.class" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/out/production/DCIT201_assignment_1_java/SmsNotification.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/DCIT201_assignment_1_java.iml" beforeDir="false" afterPath="$PROJECT_DIR$/DCIT201_assignment_1_java.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Encapsulation/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/Q1-Encapsulation/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Encapsulation/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/Q1-Encapsulation/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Encapsulation/.idea/Encapsulation.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Q1-Encapsulation/.idea/Encapsulation.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Encapsulation/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Q1-Encapsulation/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Encapsulation/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Q1-Encapsulation/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Encapsulation/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Q1-Encapsulation/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Encapsulation/src/MoMoWallet.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q1-Encapsulation/src/MoMoWallet.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Encapsulation/src/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/Q1-Encapsulation/src/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Encapsulation/src/WalletTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q1-Encapsulation/src/WalletTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Inheritance/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/Q2-Inheritance/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Inheritance/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/Q2-Inheritance/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Inheritance/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Q2-Inheritance/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Inheritance/src/IntercityBus.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q2-Inheritance/src/IntercityBus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Inheritance/src/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/Q2-Inheritance/src/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Inheritance/src/Taxi.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q2-Inheritance/src/Taxi.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Inheritance/src/Trotro.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q2-Inheritance/src/Trotro.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Inheritance/src/Vehicle.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q2-Inheritance/src/Vehicle.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Inheritance/src/VehicleTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q2-Inheritance/src/VehicleTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Inheritance/src/VipBus.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q2-Inheritance/src/VipBus.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/.idea/vcs.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/Polymorphism.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/Polymorphism.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/src/CommissionEmployee.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/src/CommissionEmployee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/src/Employee.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/src/Employee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/src/HourlyEmployee.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/src/HourlyEmployee.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/src/Intern.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/src/Intern.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/src/Payroll.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/src/Payroll.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/src/PayrollTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/src/PayrollTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Polymorphism/src/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/Q3-Polymorphism/src/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/DCIT201_assignment_1_java/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/DCIT201_assignment_1_java/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/DCIT201_assignment_1_java/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/DCIT201_assignment_1_java/workspace.xml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -20,73 +78,79 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/jerry-2006-svg/dcit201-assignment1-java-22485768.git",
-    "accountId": "bb263f51-2d35-472e-aa69-8b40a1759ad7"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;jerry-2006-svg&quot;
   }
-}]]></component>
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/jerry-2006-svg/dcit201-assignment1-java-22485768.git&quot;,
+    &quot;accountId&quot;: &quot;bb263f51-2d35-472e-aa69-8b40a1759ad7&quot;
+  }
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0098348116311475" />
-      <entry key="MS500" value="1.5628624153831376" />
-      <entry key="S2" value="2.7641858417394034" />
-      <entry key="S5" value="3.3941767949274464" />
-      <entry key="S10" value="3.6737506984755024" />
-      <entry key="S30" value="3.892147842360891" />
-      <entry key="S60" value="4.082756184921239" />
-      <entry key="M2" value="4.6202705665686805" />
-      <entry key="M5" value="5.626013790025432" />
-      <entry key="M10" value="6.946607752279131" />
-      <entry key="M15" value="10.148954358867107" />
-      <entry key="M30" value="29.874958248098473" />
-      <entry key="H1" value="74.26925967918034" />
-      <entry key="H2" value="131.24552345524143" />
-      <entry key="H4" value="181.00618574253122" />
-      <entry key="D1" value="241.89007546474792" />
-      <entry key="W1" value="254.7709836554494" />
+      <entry key="MS100" value="1.9270882262646252" />
+      <entry key="MS500" value="2.3322286452051073" />
+      <entry key="S2" value="4.050159972571033" />
+      <entry key="S5" value="5.4947267458220965" />
+      <entry key="S10" value="6.538565163574701" />
+      <entry key="S30" value="7.879640679786779" />
+      <entry key="S60" value="8.396275386191018" />
+      <entry key="M2" value="8.90772583487355" />
+      <entry key="M5" value="10.56091517859532" />
+      <entry key="M10" value="12.744310631790002" />
+      <entry key="M15" value="15.756953414228072" />
+      <entry key="M30" value="33.43475398964329" />
+      <entry key="H1" value="76.18716713358006" />
+      <entry key="H2" value="133.8360160740182" />
+      <entry key="H4" value="185.5322205033236" />
+      <entry key="D1" value="249.8833521657628" />
+      <entry key="W1" value="263.6192405390487" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
       <entry key="S2" value="0.0" />
-      <entry key="S5" value="9.697008324760487E-190" />
-      <entry key="S10" value="4.7914115257868244E-95" />
-      <entry key="S30" value="1.0516176731566026E-31" />
-      <entry key="S60" value="9.455450485719747E-16" />
-      <entry key="M2" value="1.256883479778291E-7" />
-      <entry key="M5" value="0.01492825326107703" />
-      <entry key="M10" value="0.9466419132290921" />
-      <entry key="M15" value="4.095727403295426" />
-      <entry key="M30" value="19.910118091798466" />
-      <entry key="H1" value="50.804922458295664" />
-      <entry key="H2" value="89.78312565647752" />
-      <entry key="H4" value="124.32813942115519" />
-      <entry key="D1" value="167.25215609723358" />
-      <entry key="W1" value="176.41235057530656" />
+      <entry key="S5" value="5.042400336033736E-221" />
+      <entry key="S10" value="1.0926051683957786E-110" />
+      <entry key="S30" value="6.4247732085023686E-37" />
+      <entry key="S60" value="2.3371263270207726E-18" />
+      <entry key="M2" value="6.24877661367993E-9" />
+      <entry key="M5" value="0.004493750819662918" />
+      <entry key="M10" value="0.5193806021379752" />
+      <entry key="M15" value="2.7449285314828527" />
+      <entry key="M30" value="16.299483201966996" />
+      <entry key="H1" value="45.96801943175849" />
+      <entry key="H2" value="85.4023301464144" />
+      <entry key="H4" value="121.25703212970066" />
+      <entry key="D1" value="166.55639352098567" />
+      <entry key="W1" value="176.30732480595964" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="0.988854479426265" />
-      <entry key="MS500" value="1.5536418385802884" />
-      <entry key="S2" value="2.7569778306317785" />
-      <entry key="S5" value="3.389870500820727" />
-      <entry key="S10" value="3.6712551191830087" />
-      <entry key="S30" value="3.891224292845601" />
-      <entry key="S60" value="4.082257981709056" />
-      <entry key="M2" value="4.61997181483284" />
-      <entry key="M5" value="5.640719610277388" />
-      <entry key="M10" value="7.891042212031385" />
-      <entry key="M15" value="14.238265212064736" />
-      <entry key="M30" value="49.76855091124941" />
-      <entry key="H1" value="125.05179842328998" />
-      <entry key="H2" value="221.0077797021726" />
-      <entry key="H4" value="305.3193505781983" />
-      <entry key="D1" value="409.13875753648585" />
-      <entry key="W1" value="431.1828075020983" />
+      <entry key="MS100" value="1.828308385092826" />
+      <entry key="MS500" value="2.3071245702377747" />
+      <entry key="S2" value="4.03811215089819" />
+      <entry key="S5" value="5.488079857983268" />
+      <entry key="S10" value="6.534664272713503" />
+      <entry key="S30" value="7.878122537065764" />
+      <entry key="S60" value="8.395476463331748" />
+      <entry key="M2" value="8.907301217924198" />
+      <entry key="M5" value="10.565175260322743" />
+      <entry key="M10" value="13.262396261674224" />
+      <entry key="M15" value="18.497525615420493" />
+      <entry key="M30" value="49.720680539593815" />
+      <entry key="H1" value="122.1349198599499" />
+      <entry key="H2" value="219.21848806942853" />
+      <entry key="H4" value="306.77464443114906" />
+      <entry key="D1" value="416.4362855274448" />
+      <entry key="W1" value="439.9260388462713" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -98,29 +162,30 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Application.PayrollTest.executor": "Run",
-    "Application.VehicleTest.executor": "Run",
-    "Application.WalletTest.executor": "Run",
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "git-widget-placeholder": "master",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/jerry/Desktop/DCIT201_assignment_1_java",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Application.NotificationTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PayrollTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.VehicleTest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WalletTest.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/jerry/Desktop/DCIT201_assignment_1_java&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/Inheritance/src" />
@@ -150,6 +215,18 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Completed code on question 1,2 and 3" />
     <MESSAGE value="Completed code on question 1 and 2" />
-    <option name="LAST_COMMIT_MESSAGE" value="Completed code on question 1 and 2" />
+    <MESSAGE value="File name error" />
+    <option name="LAST_COMMIT_MESSAGE" value="File name error" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/Q4-Abstraction/src/NotificationTest.java</url>
+          <line>5</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
   </component>
 </project>

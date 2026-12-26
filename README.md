@@ -1,3 +1,11 @@
+Name: Jerry Oberko
+ID: 22485768
+Github link: https://github.com/jerry-2006-svg/dcit201-assignment1-java-22485768
+
+How to run the code 
+Each question is in a folder of it own run the file that has "test in the file name"
+
+Output for each question
 Question 1
 
 Valid deposit of 8000: true
@@ -43,3 +51,21 @@ Ama Mensah is on a fixed amount
 Kofi Boateng worked 170 hours
 Esi Owusu sold GHS 30000.00
 Yaw Asante is on a fixed amount
+
+
+Question 4
+SMS to 0241234567: Lectures start on Monday. | Cost: GHS 0.05
+Email to ama@st.ug.edu.gh: Your registration has been con... | Cost: GHS 0.00
+Push to tok_a1b2c3d4: New results are available. | Cost: GHS 0.00
+FAILED: invalid SMS recipient 12345
+SMS to 0209876543: Dear student, the end of semes... | Cost: GHS 0.10
+
+Total cost: GHS 0.15
+
+SMS to 0241234567 scheduled for 2027-01-11 08:00
+Email to ama@st.ug.edu.gh scheduled for 2027-01-11 08:00
+SMS to 0209876543 scheduled for 2027-01-11 08:00
+
+
+AI DECLARATION
+I used AI to help explain the question and write a sample code on how it works
