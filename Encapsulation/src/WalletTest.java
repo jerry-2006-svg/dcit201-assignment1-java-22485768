@@ -1,3 +1,8 @@
+
+/* Oberko Jerry
+22485768
+Question 1: Encapsulation
+ */
 public class WalletTest {
     public static void main(String[] args) {
         MoMoWallet ama = new MoMoWallet("Ama Mensah", "0241234567", "1234");

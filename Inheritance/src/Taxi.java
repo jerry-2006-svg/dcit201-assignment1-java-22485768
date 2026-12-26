@@ -1,3 +1,7 @@
+/* Oberko Jerry
+22485768
+Question 2: Inheritance
+ */
 public class Taxi extends Vehicle {
     private final boolean airConditioned;
 
@@ -11,13 +15,13 @@ public class Taxi extends Vehicle {
     public double calculateFare(double km){
         double fare = super.calculateFare(km);
         if (airConditioned){
-            fare *= 0.20;
+            fare *= 1.20;
         }
         return fare;
     }
 
     @Override
     public String getDetails(){
-        return super.getDetails() + "| A/C: " + (airConditioned)+ "? (Yes/No)";
+        return super.getDetails() + "| A/C: " + (airConditioned);
     }
 }

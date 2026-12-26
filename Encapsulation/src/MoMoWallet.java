@@ -1,3 +1,7 @@
+/* Oberko Jerry
+22485768
+Question 1: Encapsulation
+ */
 public class MoMoWallet {
     private String ownerName;
     private final String phoneNumber;
@@ -48,16 +52,14 @@ public class MoMoWallet {
             return false;
         }
         to.deposit(amount);
-        transactionCount ++;
         return true;
     }
 
     public boolean changePin(String oldPin, String newPin){
-        if (this.pin.equals(oldPin) || newPin.matches("\\d{4}")|| newPin == null){
+        if (!this.pin.equals(oldPin) || newPin == null || !newPin.matches("\\d{4}")){
             return false;
         }
         this.pin = newPin;
-
         return true;
     }
 
@@ -75,14 +77,14 @@ public class MoMoWallet {
     public int getTransactionCount(){
         return transactionCount;
     }
-    public String getMaskedPhonenumber(){
+    public String getMaskedPhone(){
         String MaskedphoneNumber = phoneNumber.substring(0,3) + "*".repeat(phoneNumber.length() - 6) + phoneNumber.substring(phoneNumber.length() - 3);
         return MaskedphoneNumber;
     }
 
     @Override
     public String toString(){
-        return ownerName + "(" + phoneNumber.substring(0,3) + "*".repeat(phoneNumber.length() - 6) + phoneNumber.substring(phoneNumber.length() - 3) + ")" + "GHS: " + String.format("%.2f", balance);
+        return ownerName + "(" + getMaskedPhone()+ ")  GHS: " + String.format("%.2f", balance);
 
     }
 }

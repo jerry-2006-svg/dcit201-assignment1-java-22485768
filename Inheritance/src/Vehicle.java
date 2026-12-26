@@ -1,3 +1,8 @@
+/* Oberko Jerry
+22485768
+Question 2: Inheritance
+ */
+
 public class Vehicle{
     private final String registrationNumber;
     private final int capacity;

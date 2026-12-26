@@ -1,3 +1,8 @@
+/* Oberko Jerry
+22485768
+Question 2: Inheritance
+ */
+
 public class IntercityBus extends Vehicle{
     private final String company;
 
